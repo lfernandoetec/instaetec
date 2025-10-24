@@ -1,0 +1,11 @@
+# Framework principal
+Django>=5.0
+# Framework de API
+django-ninja>=1.2.3
+# Autenticação via JSON Web Token
+#djangorestframework>=3.15.1
+djangorestframework-simplejwt>5.3.1
+# Upload e manipulação de imagem
+Pillow>=10.3.0
+# Permite o app Reactive Native se conectar ao backend sem erro de CORS
+django-cors-headers
